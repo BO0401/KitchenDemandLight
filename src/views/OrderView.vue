@@ -40,6 +40,17 @@ function submitOrder() {
   store.setMaterials(materials.value);
   store.setContact(contact.value);
   store.setAddress(address.value);
+  // 保存订单到localStorage
+  const order = {
+    materials: JSON.parse(JSON.stringify(materials.value)),
+    contact: contact.value,
+    address: address.value,
+    time: new Date().toLocaleString(),
+    status: '待处理',
+  };
+  const orders = JSON.parse(localStorage.getItem('orders') || '[]');
+  orders.push(order);
+  localStorage.setItem('orders', JSON.stringify(orders));
   alert('订单已提交！');
   // 可扩展为后端提交
 }
