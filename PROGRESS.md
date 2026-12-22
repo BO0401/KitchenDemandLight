@@ -1,0 +1,8 @@
+# KitchenDemandLight · 每日执行记录（PROGRESS）
+
+> 每日定时任务执行后在末尾追加一行，格式：`| Dnn | YYYY-MM-DD | 任务简述 | commit短hash |`。
+> 判定下一次执行点：取本表最后一个 Day 编号 + 1，对应 [DAILY_PLAN.md](DAILY_PLAN.md)。
+
+| Day | 日期 | 完成内容 | commit |
+|---|---|---|---|
+| — | 2026-12-23 | 规划启动：建立 ROADMAP / DAILY_PLAN / PROGRESS，尚未执行 D1 | — |
