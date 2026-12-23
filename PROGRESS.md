@@ -6,3 +6,4 @@
 | Day | 日期 | 完成内容 | commit |
 |---|---|---|---|
 | — | 2026-12-23 | 规划启动：建立 ROADMAP / DAILY_PLAN / PROGRESS，尚未执行 D1 | — |
+| D1 | 2026-12-23 | 重写 README.md：定位、功能、快速开始、目录、ROADMAP 链接 | - |
