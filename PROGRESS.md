@@ -8,3 +8,4 @@
 | — | 2026-12-23 | 规划启动：建立 ROADMAP / DAILY_PLAN / PROGRESS，尚未执行 D1 | — |
 | D1 | 2026-12-23 | 重写 README.md：定位、功能、快速开始、目录、ROADMAP 链接 | - |
 | D2 | 2026-12-24 | 修复 HomeView 失效图片引用，改为纯文字资质说明占位 | - |
+| D3 | 2026-12-25 | 扩展 src/types.d.ts：Material 增 id/category/unit，新增 OrderItem/Order/Settings/SchemaVersion | - |
