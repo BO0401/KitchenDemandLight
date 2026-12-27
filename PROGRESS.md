@@ -10,3 +10,4 @@
 | D2 | 2026-12-24 | 修复 HomeView 失效图片引用，改为纯文字资质说明占位 | - |
 | D3 | 2026-12-25 | 扩展 src/types.d.ts：Material 增 id/category/unit，新增 OrderItem/Order/Settings/SchemaVersion | - |
 | D4 | 2026-12-26 | 新增 src/constants/catalog.ts：计量单位与食材分类常量 | - |
+| D5 | 2026-12-27 | 新增 src/utils/storage.ts：统一 localStorage 读写封装（带 try/catch 与版本号） | - |
