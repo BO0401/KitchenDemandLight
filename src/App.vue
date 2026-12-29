@@ -11,27 +11,29 @@
 </script>
 
 <style>
+@import './styles/tokens.css';
+
 body {
   margin: 0;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: #f7f7f7;
+  font-family: var(--font-family);
+  background: var(--color-bg);
 }
 .nav {
   display: flex;
-  gap: 24px;
+  gap: var(--space-xl);
   justify-content: center;
-  padding: 16px 0;
-  background: #fff;
-  box-shadow: 0 2px 8px #0001;
-  margin-bottom: 24px;
-  border-radius: 0 0 12px 12px;
+  padding: var(--space-lg) 0;
+  background: var(--color-surface);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: var(--space-xl);
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
 }
 .nav a {
-  color: #409eff;
+  color: var(--color-primary);
   text-decoration: none;
   font-weight: bold;
 }
 .nav a.router-link-exact-active {
-  color: #222;
+  color: var(--color-text);
 }
-</style> 
+</style>

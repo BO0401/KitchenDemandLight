@@ -1,0 +1,41 @@
+/* Design tokens - 取值来自现有界面配色与尺寸，集中定义供各视图复用 */
+:root {
+  /* 颜色 */
+  --color-primary: #409eff;
+  --color-primary-hover: #3076c9;
+  --color-primary-soft: #bcdcff;
+  --color-bg: #f7f7f7;
+  --color-surface: #fff;
+  --color-surface-muted: #f5f5f5;
+  --color-surface-subtle: #f5f7fa;
+  --color-text: #222;
+  --color-text-secondary: #666;
+  --color-text-muted: #888;
+  --color-border: #ddd;
+  --color-border-subtle: #eee;
+  --color-border-strong: #ccc;
+  --color-shadow: #0001;
+
+  /* 字体 */
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --font-size-sm: 14px;
+  --font-size-base: 16px;
+  --font-size-lg: 18px;
+
+  /* 间距 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* 阴影 */
+  --shadow-sm: 0 2px 8px var(--color-shadow);
+  --shadow-md: 0 2px 12px var(--color-shadow);
+}
