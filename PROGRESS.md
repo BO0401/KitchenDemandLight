@@ -13,3 +13,4 @@
 | D5 | 2026-12-27 | 新增 src/utils/storage.ts：统一 localStorage 读写封装（带 try/catch 与版本号） | - |
 | D6 | 2026-12-28 | 新增 .editorconfig 与 .github/workflows/ci.yml（npm ci + build 门禁） | - |
 | D7 | 2026-12-29 | 新增 src/styles/tokens.css 设计令牌并在 App.vue 引入 | - |
+| D8 | 2026-12-30 | 新增 src/data/seedMaterials.ts：20 项常用食材种子数据（含分类/单位） | - |
