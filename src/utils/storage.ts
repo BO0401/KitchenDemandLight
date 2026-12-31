@@ -1,10 +1,11 @@
 // 统一 localStorage 读写封装：异常保护 + schema 版本号
 
-import type { Order, SchemaVersion } from '../types';
+import type { Material, Order, SchemaVersion } from '../types';
 
 /** 本地存储键名（沿用旧 orders 键，保证历史数据可读） */
 export const STORAGE_KEYS = {
   ORDERS: 'orders',
+  MATERIALS: 'materials',
   SCHEMA_VERSION: 'schema_version',
 } as const;
 
@@ -64,4 +65,15 @@ export function readOrders(): Order[] {
 /** 写入订单列表 */
 export function writeOrders(orders: Order[]): boolean {
   return writeJSON(STORAGE_KEYS.ORDERS, orders);
+}
+
+/** 读取食材目录：无记录或格式非法时返回 null，以区分未初始化与空目录 */
+export function readMaterials(): Material[] | null {
+  const data = readJSON<unknown>(STORAGE_KEYS.MATERIALS, null);
+  return Array.isArray(data) ? (data as Material[]) : null;
+}
+
+/** 写入食材目录 */
+export function writeMaterials(materials: Material[]): boolean {
+  return writeJSON(STORAGE_KEYS.MATERIALS, materials);
 }
