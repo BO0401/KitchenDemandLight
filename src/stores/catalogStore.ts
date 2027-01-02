@@ -13,11 +13,48 @@ function generateId(): string {
 /** 目录条目输入：id 可选，省略时自动生成 */
 export type MaterialInput = Omit<Material, 'id'> & { id?: string };
 
+/** 名称模糊匹配：空关键词匹配全部，忽略大小写 */
+function matchesSearch(material: Material, keyword: string): boolean {
+  return !keyword || material.name.toLowerCase().includes(keyword);
+}
+
 export const useCatalogStore = defineStore('catalog', {
   state: () => ({
     materials: [] as Material[],
+    searchQuery: '',
+    categoryFilter: '',
   }),
+  getters: {
+    /** 按 searchQuery 对名称做子串搜索 */
+    searchResults(state): Material[] {
+      const keyword = state.searchQuery.trim().toLowerCase();
+      return state.materials.filter((m) => matchesSearch(m, keyword));
+    },
+
+    /** 搜索结果与分类过滤叠加；categoryFilter 为空表示全部分类 */
+    filteredMaterials(state): Material[] {
+      const keyword = state.searchQuery.trim().toLowerCase();
+      return state.materials.filter(
+        (m) =>
+          matchesSearch(m, keyword) &&
+          (!state.categoryFilter || m.category === state.categoryFilter)
+      );
+    },
+  },
   actions: {
+    setSearchQuery(query: string): void {
+      this.searchQuery = query;
+    },
+
+    setCategoryFilter(category: string): void {
+      this.categoryFilter = category;
+    },
+
+    resetFilters(): void {
+      this.searchQuery = '';
+      this.categoryFilter = '';
+    },
+
     /** 持久化当前列表到 localStorage */
     persist(): boolean {
       return writeMaterials(this.materials);

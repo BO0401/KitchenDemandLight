@@ -16,3 +16,4 @@
 | D8 | 2026-12-30 | 新增 src/data/seedMaterials.ts：20 项常用食材种子数据（含分类/单位） | - |
 | D9 | 2026-12-31 | 新增 src/stores/catalogStore.ts：食材目录 store（列表/增/删/改/持久化） | - |
 | D10 | 2027-01-01 | 新增 src/components/MaterialList.vue：按分类展示食材列表 | - |
+| D11 | 2027-01-02 | 实现 catalogStore 搜索与分类过滤 getter | - |
